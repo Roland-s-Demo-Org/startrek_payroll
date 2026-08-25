@@ -48,7 +48,7 @@ if ($_POST) {
         do {
             /* store first result set */
             echo "<center>";
-            echo "<h2>Welcome, " . $user . "</h2><br>";
+            echo "<h2>Welcome, " . htmlentities($user, ENT_QUOTES) . "</h2><br>";
             echo "<table style='border-radius: 25px; border: 2px solid black;' cellspacing=30>";
             echo "<tr><th>Username</th><th>Salary</th></tr>";
             if ($result = $conn->store_result()) {
